@@ -1,0 +1,12 @@
+Linux Learning Journal 
+
+Topics:
+1. Linux Commands 
+2. File management 
+3. Permission
+4. Ownership 
+5. Git and Github 
+
+My Goal:
+Become proficient in linux and DevOps 
+
