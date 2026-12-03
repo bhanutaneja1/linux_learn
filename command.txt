@@ -1,0 +1,5 @@
+pwd - show current directory
+ls - list files
+mkdir - create directory
+mkdir ghi
+ls -la
